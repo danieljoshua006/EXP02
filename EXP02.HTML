@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Rental Service</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        table, th, td {
+            border: 1px solid black;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Welcome to Our Car Rental Service</h1>
+    <p>Rent a car easily and conveniently. Fill out the form below to get started!</p>
+
+    <h2>Rental Form</h2>
+    <form action="/action_page.php" method="get">
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="fname">First Name:</label>
+            <input type="text" id="fname" name="fname" required><br><br>
+            <label for="lname">Last Name:</label>
+            <input type="text" id="lname" name="lname" required><br><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Car Rental Details</legend>
+            <label for="carType">Select Car Type:</label>
+            <select id="carType" name="carType">
+                <option value="sedan">Sedan</option>
+                <option value="suv">SUV</option>
+            </select><br><br>
+
+            <label for="pickupDate">Pickup Date:</label>
+            <input type="date" id="pickupDate" name="pickupDate" required><br><br>
+
+            <label for="returnDate">Return Date:</label>
+            <input type="date" id="returnDate" name="returnDate" required><br><br>
+        </fieldset>
+
+        <input type="submit" value="Submit">
+    </form>
+
+    <h2>Available Cars</h2>
+    <table>
+        <tr>
+            <th>Car Type</th>
+            <th>Price per Day</th>
+            <th>Availability</th>
+        </tr>
+        <tr>
+            <td>Sedan</td>
+            <td>₹2000</td>
+            <td>Available</td>
+        </tr>
+        <tr>
+            <td>SUV</td>
+            <td>₹3000</td>
+            <td>Available</td>
+        </tr>
+        
+    </table>
+
+    <h2>Contact Us</h2>
+    <p>If you have any questions, feel free to reach out!</p>
+    <a href="danijos006@gmail.com">danijos006@gmail.com</a>
+
+    <h2>Media</h2>
+    <h3>Our Fleet</h3>
+    <img src="E:\valparai\IMG_7801.jpg" height="300" width="200"><br><br>
+    <img src="C:\Users\danij\Downloads\IMG_3569.jpeg" height="300" width="200"><br><br>
+
+    <h3>Promotional Video</h3>
+    <video width="600" controls>
+        <source src="promo_video.mp4" type="video/mp4">
+    </video><br><br>
+
+    <h3>Audio Testimonial</h3>
+    <audio controls>
+        <source src="testimonial.mp3" type="audio/mpeg">
+        Your browser does not support the audio tag.
+    </audio><br><br>
+
+    <h2>Progress Bar</h2>
+    <progress value="70" max="100"></progress>
+    <p>70% of our cars are currently booked!</p>
+
+   <h3>Our Location (Google Maps)</h3>
+<iframe width="300" height="200"
+src=https://share.google/xOxPUuUvy67WqNxVT
+allowfullscreen></iframe
